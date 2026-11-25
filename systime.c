@@ -12,12 +12,12 @@ int main(void)
         perror("open");
         return 1;
     }
-    for (long i = 0; i < 50000L; i++)
+    for (long i = 0; i < 1L; i++)
         if (write(fd, &c, 1) != 1) {
             perror("write");
             return 1;
         }
     close(fd);
-    printf("done: 50000 write() calls\n");
+    printf("done: 1  byte  write() calls\n");
     return 0;
 }
