@@ -1,0 +1,1 @@
+savedcmd_hello_lkm.ko := ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1 --force-group-allocation  -T /usr/src/linux-headers-7.3.0-11-generic/scripts/module.lds -o hello_lkm.ko hello_lkm.o hello_lkm.mod.o .module-common.o

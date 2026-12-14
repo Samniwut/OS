@@ -1,0 +1,4 @@
+1) printf() from libc
+2) write() wrapper
+3) syscall(SYS_write)
+pid = 2123 (via SYS_getpid)
